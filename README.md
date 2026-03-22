@@ -1,16 +1,23 @@
-## Hi there 👋
+### Version
+- vx.x.x
+- 1 - 대규모
+- 2 - 기능
+- 3 - 버그·리팩토링
 
-<!--
-**potato-black/potato-black** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Branch
+- 메인브랜치: 상시배포가능상태
+- 보조브랜치: 개발 후 머지
+- feature/카드공유기능추가
+- fix/버그수정
+- refactor/위젯개선
 
-Here are some ideas to get you started:
+### Commit Message
+- 2026-03-22 FEAT: 로그인 화면 이메일 유효성 검사 추가
+- 2026-03-22 FIX: 다크모드 안보이는 현상 수정
+- 2026-03-22 REF: 위젯 코드구조 수정
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### PR Message
+- 개요:
+- 변경사항:
+- 이미지:
+- 참고:
