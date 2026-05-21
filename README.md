@@ -21,3 +21,15 @@
 - 개요:
 - 변경사항:
 - 참고:
+
+### Merge Message
+- 제목: Feature:이미지클릭기능추가
+- 내용: 검토 완료 및 승인
+
+### 깃작업 절차
+1. IDE에서 main브랜치 동기화
+2. IDE에서 보조브랜치 생성 및 코딩
+3. IDE에서 Commit 및 Push 수행
+4. GitHub에서 PR 및 Merge 수행
+5. GitHub에서 보조브랜치 삭제
+6. IDE에서 main브랜치 동기화
